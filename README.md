@@ -1,6 +1,6 @@
 # Lazurite Protocol
 
-Lazurite is a universal, multichain DeFi protocol for EVM-compatible ecosystems. It provides an ERC-20 Token Factory, a V2/ERC-20 Liquidity Locker, Token Vesting, a V3/Algebra NFT Liquidity Locker, and Lazurite Multisender.
+Lazurite is a multichain DeFi protocol for EVM-compatible ecosystems. It provides an ERC-20 Token Factory, a ERC-721 & ERC-20 Liquidity Locker, Token Vesting and Multisender.
 
 - Website: [https://lazurite.app](https://lazurite.app)
 - X: [@lzrtte](https://x.com/lzrtte)
